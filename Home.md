@@ -3,13 +3,13 @@ Using Media Center Status Application you can easily keep your friends in Facebo
 You can also follow your Twitter friends tweets using the application. You will get a notification in Media Center whenever someone you follow tweets. Tweet is shown 5 or 10 seconds depending on length of the tweet. Dialogs will automatically disappear after 5 or 10 seconds, or you can close it immediately by pressing OK in the tweet dialog (just press OK on remote control).
 
 **Status updates**
-You can fully customize the status strings. By default, if you're watching recorded TV, live TV, DVD or video, your status is updated to "is watching [program/video/DVD](program_video_DVD)". 
+You can fully customize the status strings. By default, if you're watching recorded TV, live TV, DVD or video, your status is updated to `is watching [program/video/DVD](program_video_DVD)`. 
 
-* If you're recording TV program, your status will be updated to "is recording [program](program)". 
+* If you're recording TV program, your status will be updated to `is recording [program](program)`. 
 
-* If you're watching pictures, you status will be changed to "is looking at pictures". 
+* If you're watching pictures, you status will be changed to `is looking at pictures`. 
 
-	* If you're listening to music status will be "is listening to [artist](artist) - [track/album](track_album)". You may configure if status will be updated per track or per album.
+* If you're listening to music status will be `is listening to [artist](artist) - [track/album](track_album)`. You may configure if status will be updated per track or per album.
 
 Application checks Media Center status every 10 seconds (configurable) and only updates the status if change is detected.
 
